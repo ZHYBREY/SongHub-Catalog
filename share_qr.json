@@ -1,4 +1,4 @@
 {
-  "version": 3,
-  "imageUrl": "https://raw.githubusercontent.com/ZHYBREY/SongHub-Catalog/main/share_qr.png"
+  "version": 4,
+  "imageUrl": "https://api.qrserver.com/v1/create-qr-code/?size=456x456&data=https%3A%2F%2Fgithub.com%2FZHYBREY%2FSongHubRemote%2Freleases%2Fdownload%2F2.4%2Fapp-debug.apk"
 }
